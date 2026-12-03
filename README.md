@@ -19,7 +19,7 @@ favicon.svg         Browser tab icon
 
 Search `index.html` for these and replace them:
 
-- `YOUR_LINKEDIN_URL` (appears twice)
+
 - `TODO` comments: program title, flood-relief organization and year, optional deployment details
 - After publishing, put the full URL in the `og:image` tag so LinkedIn previews show your photo
 
