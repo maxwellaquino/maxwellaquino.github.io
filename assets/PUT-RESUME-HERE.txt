@@ -1,0 +1,7 @@
+Upload your resume PDF into this folder and name it exactly:
+
+    Maxwell_Aquino_Resume.pdf
+
+The "View Resume" and "Download PDF" buttons on the site point to that file.
+Before uploading, remove your phone number and update the dates (active duty ended January 2026),
+since anyone on the internet can open this file. You can delete this note afterward.
